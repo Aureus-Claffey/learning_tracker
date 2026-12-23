@@ -1,22 +1,12 @@
+import { Link } from "react-router-dom";
 export function NavBar() {
     return (
-        <div className="NavBar">
-            <button onClick={() => {
-
-            }}>My previous learning</button>
-
-            <button onClick={() => {
-
-            }}>My current learning</button>
-            <button onClick={() => {
-
-            }}>Home</button>
-            <button onClick={() => {
-
-            }}>My future projects</button>
-            <button onClick={() => {
-
-            }}>My completed projects</button>
-        </div>
+        <nav className="navBarContainer">
+            <Link to="/previousLearning" className="nav-item">Previous Learning</Link>
+            <Link to="/" className="nav-item">Homepage</Link>
+            <Link to="/currentLearning" className="nav-item">Current Learning</Link>
+            <Link to="/futureProjects" className="nav-item">Future Projects</Link>
+            <Link to="/completedProjects" className="nav-item">Completed Projects</Link>
+        </nav>
     );
 } 

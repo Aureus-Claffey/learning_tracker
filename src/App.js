@@ -2,23 +2,26 @@ import './App.css';
 import { Header } from './Header';
 import { Body } from './Body';
 import { NavBar } from './NavBar';
+import PreviousLearning from "./PreviousLearning";
+import CurrentLearning from "./CurrentLearning";
+import FutureProjects from "./FutureProjects";
+import CompletedProjects from "./CompletedProjects";
+import Home from "./Home";
+import { Routes, Route } from "react-router-dom";
 
 
 function App() {
-  const bodyData = {
-    HeaderOne: "My Goal"
-    , HeaderTwo: "Tasks"
-    , HeaderThree: "Outcome"
-    , ParagraphOne: "I wanted to stop and demonstrate the things I learned so far in my course."
-    , ParagraphTwo: "I Will add features to this application as I learn new things the information I am working on will appere here."
-    , ParagraphThree: "I Hope to learn enough to flesh out this web application I plan for this to be a SPA Learning Tracker."
-  }
   return (
     <>
       <Header />
       <NavBar />
-      <Body {...bodyData} />
-
+      <Routes>
+        <Route path="/previousLearning" element={<PreviousLearning />} />
+        <Route path="/currentLearning" element={<CurrentLearning />} />
+        <Route path="/futureProjects" element={<FutureProjects />} />
+        <Route path="/completedProjects" element={<CompletedProjects />} />
+        <Route path="/" element={<Home />} />
+      </Routes>
 
     </>
   );

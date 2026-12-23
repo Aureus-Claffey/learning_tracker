@@ -5,7 +5,7 @@ export function Body(props){
         <h2>{props.HeaderOne}</h2>
         <p>{props.ParagraphOne}</p>
     </div>
-    <div>
+    <div className="bodyDiv">
         <h2>{props.HeaderTwo}</h2>
         <p>{props.ParagraphTwo}</p>
     </div>
